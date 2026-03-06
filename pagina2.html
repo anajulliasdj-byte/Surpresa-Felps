@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Surpresa Batman</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align:center;
+}
+
+header{
+    background: #111;
+    padding:40px;
+}
+
+h1{
+    font-size:50px;
+    color:#FFD700;
+}
+
+p{
+    font-size:20px;
+}
+
+.bat-signal{
+    font-size:70px;
+    margin-top:10px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:15px;
+    border:4px solid #FFD700;
+    transition:0.4s;
+}
+
+.galeria img:hover{
+    transform:scale(1.08);
+    box-shadow:0px 0px 20px yellow;
+}
+
+footer{
+    background:#111;
+    padding:30px;
+    font-size:18px;
+}
+
+.botao{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:18px;
+    background:#FFD700;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="bat-signal">🦇</div>
+
+<h1>Feliz Aniversário!</h1>
+
+<p>Hoje Gotham inteira comemora o aniversário de um herói!</p>
+
+<p>Essa página é para lembrar das nossas melhores aventuras.</p>
+
+</header>
+
+<section class="galeria">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpg">
+
+</section>
+
+<footer>
+
+<p>Parceiro de Gotham desde sempre 🦇</p>
+
+<p>Obrigado por todas as risadas, aventuras e momentos épicos!</p>
+
+<button class="botao" onclick="alert('Você é lendário! Feliz aniversário! 🦇🎉')">
+Mensagem secreta
+</button>
+
+</footer>
+
+</body>
+</html>
